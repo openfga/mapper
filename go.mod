@@ -3,7 +3,7 @@ module github.com/openfga/mapper
 go 1.26.0
 
 require (
-	github.com/expr-lang/expr v1.18.1
+	github.com/expr-lang/expr v1.18.2
 	github.com/goccy/go-yaml v1.19.2
 	github.com/stretchr/testify v1.12.1
 )
